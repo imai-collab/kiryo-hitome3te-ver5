@@ -1,0 +1,8 @@
+{
+  "name": "ひと目の詰み３手詰ver5",
+  "description": "手数を表示\n応手複数指定\n手順はずれ表示",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
